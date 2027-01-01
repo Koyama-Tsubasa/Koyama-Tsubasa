@@ -7,7 +7,16 @@
 <h2 align="left">Employment History:</h2>
 <table align="center">
   <tr>
-    <td>09/2023 - present</td>
+    <td>01/2027 - present</td>
+    <td>
+      <b>Lead Software Engineer,
+      <a href="https://www.cadence.com/en_US/home/tools/digital-design-and-signoff/silicon-signoff/pegasus-verification-system.html" target="_blank">Pegasus Verification System</a>,
+      <a href="https://www.cadence.com/en_US/home.html/" target="_blank"><i>Cadence Design Systems, Inc.</i></a>,
+      Taiwan</b>
+    </td>
+  </tr>
+  <tr>
+    <td>09/2023 - 12/2026</td>
     <td>
       <b>Software Engineer II,
       <a href="https://www.cadence.com/en_US/home/tools/digital-design-and-signoff/silicon-signoff/pegasus-verification-system.html" target="_blank">Pegasus Verification System</a>,
